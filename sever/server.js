@@ -23,6 +23,7 @@ const connectDB = async () => {
     await mongoose.connect(process.env.MONGODB_URI);
     console.log("MongoDB connected successfully!");
   } catch (error) {
+   console.log("Mongo URI exists:", !!process.env.MONGO_URI);
     console.error("MongoDB connection error:", error.message);
   }
 }; 
