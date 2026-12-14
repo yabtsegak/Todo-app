@@ -139,9 +139,9 @@ const loginUser = async (req, res) => {
 
     // 5. Set cookie
     res.cookie("token", token, {
-      httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
-      sameSite: "lax",
+       httpOnly: true,
+  secure: true,
+  sameSite: "none",
       maxAge: 60 * 60 * 1000,
     });
 
